@@ -56,6 +56,18 @@ The folder holds the research design, the R scripts (brand names replaced) and t
 
 ---
 
+## 4 · Loved or Punished: what athletes reward in gels and hydration drinks
+
+[![Regression coefficients by attribute, for gels and hydration](loved-or-punished/figures/08_regression_coefficients.png)](loved-or-punished/)
+
+My final project for AI and Data Analysis at McCombs, written as a memo for a marketing team. I took 84,769 Amazon reviews of energy gels and hydration drinks and asked what makes an endurance athlete love or punish a product. I tagged each review by what it talks about (stomach, cramps, texture, energy, flavor, price, recommendation, packaging), found the reviews that mention training or racing, and ran a regression for each segment in Python.
+
+What the data said: in gels, the stomach and energy move the rating and flavor does not; in hydration, people reward a drink that stops cramps; gels and mass hydration drinks have different buyers (36.5% of gel reviews mention training, 1.7% of Gatorade's); and the biggest punishment is a leaking or damaged pack.
+
+Memo, notebooks and figures: [`loved-or-punished/`](loved-or-punished/) · [project README](loved-or-punished/README.md) · [memo (PDF)](loved-or-punished/memo/Loved_or_Punished_memo.pdf)
+
+---
+
 ## Repository map
 
 ```
@@ -70,6 +82,11 @@ digitalportfolio/
 │   ├── README.md              Research design, methods, findings, limitations
 │   ├── code/                  Six R scripts, one per method
 │   └── figures/               Seven brand-free charts
+├── loved-or-punished/         Amazon reviews of gels and hydration drinks (memo, notebooks, figures)
+│   ├── README.md              Question, data, method, findings, limitations
+│   ├── memo/                  The memo as a PDF
+│   ├── notebooks/             Two Python notebooks: build the data, run the analysis
+│   └── figures/               Eight charts
 └── personal-website/          mariaserrano.co, documented
     └── README.md
 ```
