@@ -22,14 +22,14 @@ A single-page tool that answers one question for marketing job seekers: *which o
 |---|---|
 | **Job search** | 65 open roles in the United States and Colombia (verified November 21, 2026), explained card by card: what the job is, where it sits in marketing, requirements, what to study, how to approach it. |
 | **Learn the areas** | The eight areas of marketing, grouped into analytical and strategic: the question each area answers, methods, tools, role types, where the jobs are, what to study. |
-| **Dream Jobs** | A shortlist ranked 0–100 by resume match (35), role fit (25), the viewer's interest (25) and salary compatibility (15), with favorites, statuses, notes and CSV/JSON export. |
+| **Dream Jobs** | A shortlist ranked 0–100 against the viewer's resume, interests and salary targets, with favorites, statuses, notes and CSV/JSON export. |
 
 Anyone can bring their own profile: upload a resume (PDF, Word or text) for a keyword match against every posting, set salary targets per currency, add openings in any country, promote any opening to Dream Jobs and export the data. Everything runs in the browser; nothing is uploaded anywhere.
 
 **Grounded in the MS in Marketing curriculum.** The role taxonomy, the "What to study" note on every opening, the "Master's courses that prepare you" list on every area and Dream Job, and the role-fit rating were written from the published curriculum of the UT Austin McCombs MS in Marketing, core and electives alike: Marketing Management, Financial Management, Statistics for Marketing, Marketing Analytics I–III, Data Analysis, Data Analytics & Dynamic Pricing, Brand & Growth Strategy, Design Thinking, Data Visualization & Storytelling, SQL, Experimental Design, Human Insights, Consumer Behavior, Market Data & Demand Modeling, Digital Marketing & Measurement, Marketing Channels, AI in Marketing, Clients, Consulting & Communication, Consumer Well-Being, The Role of Marketing in Societal Bias and the Marketing Intelligence Capstone. Only course titles and concepts appear here; no course materials and no personal data from the author's own search (salary targets, previous pay, visa notes, ratings) are in the repository.
 
 **Stack:** one HTML file, vanilla JavaScript, HTML-bar charts with a colorblind-checked palette, light and dark mode, phone layout, no build step.
-**Code and data:** [`job-search-finder/`](job-search-finder/) · [project README](job-search-finder/README.md)
+**Project:** [live page](https://mariaserrano01.github.io/digitalportfolio/job-search-finder/) · [project README](job-search-finder/README.md)
 
 <details>
 <summary>More screenshots</summary>
@@ -52,7 +52,7 @@ A team case for a marketing case competition at McCombs. The client, a heritage 
 
 What the data said: the problem was reach, not appeal; the gate was identity, not price; and the shoppers most moved by heritage language were the least likely to buy. The recommendation was a fit-first entry experience, not a discount.
 
-The folder holds the research design, the R scripts (brand names replaced) and the brand-free figures. Code and methods: [`market-research-case/`](market-research-case/) · [project README](market-research-case/README.md)
+The folder holds the research design and the brand-free figures; the code is team work and is not published (walkthrough on request). Project: [`market-research-case/`](market-research-case/) · [project README](market-research-case/README.md)
 
 ---
 
@@ -64,7 +64,7 @@ My final project for AI and Data Analysis at McCombs, written as a memo for a ma
 
 What the data said: in gels, the stomach and energy move the rating and flavor does not; in hydration, people reward a drink that stops cramps; gels and mass hydration drinks have different buyers (36.5% of gel reviews mention training, 1.7% of Gatorade's); and the biggest punishment is a leaking or damaged pack.
 
-Memo, notebooks and figures: [`loved-or-punished/`](loved-or-punished/) · [project README](loved-or-punished/README.md) · [memo (PDF)](loved-or-punished/memo/Loved_or_Punished_memo.pdf)
+Memo and figures (the notebooks are not published; walkthrough on request): [`loved-or-punished/`](loved-or-punished/) · [project README](loved-or-punished/README.md) · [memo (PDF)](loved-or-punished/memo/Loved_or_Punished_memo.pdf)
 
 ---
 
@@ -75,20 +75,19 @@ digitalportfolio/
 ├── index.html                 Landing page for GitHub Pages
 ├── job-search-finder/         Marketing Job Search Finder
 │   ├── index.html             The whole app, one file
-│   ├── README.md              How it works, scoring, data
+│   ├── README.md              What it does, privacy, sample data
 │   ├── sample-resume.txt      A resume to try the resume match with
 │   └── docs/                  Screenshots
-├── market-research-case/      Market research case (methods, R code, figures)
+├── market-research-case/      Market research case (research design, figures)
 │   ├── README.md              Research design, methods, findings, limitations
-│   ├── code/                  Six R scripts, one per method
 │   └── figures/               Seven brand-free charts
-├── loved-or-punished/         Amazon reviews of gels and hydration drinks (memo, notebooks, figures)
+├── loved-or-punished/         Amazon reviews of gels and hydration drinks (memo, figures)
 │   ├── README.md              Question, data, method, findings, limitations
 │   ├── memo/                  The memo as a PDF
-│   ├── notebooks/             Two Python notebooks: build the data, run the analysis
 │   └── figures/               Eight charts
-└── personal-website/          mariaserrano.co, documented
-    └── README.md
+├── personal-website/          mariaserrano.co, documented
+│   └── README.md
+└── LICENSE                    All rights reserved
 ```
 
 ---
@@ -98,3 +97,7 @@ digitalportfolio/
 Bogotá · Austin · [LinkedIn](https://www.linkedin.com/in/maria-camila-serrano-lopez/) · [mariaserrano.co](https://mariaserrano.co)
 
 </div>
+
+---
+
+© 2026 María Camila Serrano López. All rights reserved. This repository is a portfolio showcase: you may view it, but you may not copy, reuse, modify or redistribute its code, text, figures, data or methods without written permission. See [LICENSE](LICENSE).
