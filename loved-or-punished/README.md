@@ -20,14 +20,14 @@ I started with 86,120 reviews and removed 769 duplicates, 474 reviews of 28 prod
 
 | Step | How |
 |---|---|
-| Build the data set | Filtered three Amazon categories by brand and product type ([`00_build_dataset.ipynb`](notebooks/00_build_dataset.ipynb)) |
+| Build the data set | Filtered three Amazon categories by brand and product type |
 | Clean and describe | Duplicates, wrong products, empty reviews, missing prices; distributions of ratings, brands, years, review length and price |
 | Tag what each review talks about | Keyword lists for eight attributes: stomach, muscle cramps, texture, energy, flavor, price, recommendation and packaging |
 | Check the tags | Read random samples of tagged reviews and counted how many were right |
 | Find the athletes | A second keyword list for reviews that mention training or racing |
 | Weigh the attributes | A linear regression of the star rating on the attributes, one for gels and one for hydration |
 
-The analysis is in [`01_analysis.ipynb`](notebooks/01_analysis.ipynb), in Python (pandas, matplotlib, statsmodels).
+The analysis ran in Python (pandas, matplotlib, statsmodels). The notebooks are not published; a walkthrough is available on request.
 
 ## What I found
 
@@ -73,14 +73,14 @@ I directed the project and used Claude as my assistant for the Python code. The 
 loved-or-punished/
 ├── README.md
 ├── memo/Loved_or_Punished_memo.pdf   The memo, with the one-page summary first
-├── notebooks/
-│   ├── 00_build_dataset.ipynb        Builds reviews.csv and products.csv from the public files
-│   └── 01_analysis.ipynb             Cleaning, distributions, attributes, regression
 └── figures/                          The eight charts
 ```
 
-The review data is not in this repository. It belongs to the Amazon Reviews 2023 data set, and `00_build_dataset.ipynb` rebuilds it from the public files. In the public copy of the notebook and the memo I cleared the two outputs that printed raw review text and reviewer IDs.
+The review data is not in this repository. It belongs to the public Amazon Reviews 2023 data set. In the memo I cleared the outputs that printed raw review text and reviewer IDs.
 
-To run it again: run `00_build_dataset.ipynb`, upload `reviews.csv` and `products.csv` to a Colab session, open `01_analysis.ipynb` and click "Run all".
 
 [← Back to the portfolio](../README.md)
+
+---
+
+© 2026 María Camila Serrano López. All rights reserved. This repository is a portfolio showcase: you may view it, but you may not copy, reuse, modify or redistribute its code, text, figures, data or methods without written permission. See [LICENSE](../LICENSE).
